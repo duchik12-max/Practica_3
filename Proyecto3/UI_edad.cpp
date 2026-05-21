@@ -1,0 +1,22 @@
+#include "UI_edad.h"
+#include <iostream>
+#include <string>
+using namespace std;
+namespace View 
+{
+	void UI_edad::prompt(string s)
+	{
+		cout << s;
+	}
+	void UI_edad::prompt(int i)
+	{
+		cout << i;
+	}
+
+	int UI_edad::getInput()
+	{
+		int x;
+		cin >> x;
+		return x;
+	}
+}
